@@ -1,0 +1,44 @@
+#mypic{
+    border: 5px solid skyblue;
+    margin: auto;
+
+}
+html{
+    border-color: blue;
+}
+body{
+    background-color: black;
+    
+}
+.heading, p{
+    color: white;
+    font-size: 2rem;
+    font-family:"Libre Baskerville", serif;
+}
+h1{
+    color: white;
+    font-size: 2rem;
+    font-weight: bold;
+    font-family:"Libre Baskerville", serif;
+    
+}
+hr{
+    border-width: 2px;
+    
+}
+p{
+    font-size: 1.5rem;
+    color: aqua;
+}
+li{
+    color: grey;
+    font-size: 1.5rem;
+}
+li{
+    font-style: italic;
+    color: aqua;
+}
+.heading1{
+    color: aquamarine;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
